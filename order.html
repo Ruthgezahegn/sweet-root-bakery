@@ -1,0 +1,109 @@
+<link rel="stylesheet" href="Styles/order.css">
+<!-- order.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweetroot Bakery | Order</title>
+  <link rel="stylesheet" href="Styles/order.css" />
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a class="brand" href="#">Sweetroot</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="menu">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="active" href="order.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+
+    <!-- Top Title -->
+    <section class="order-hero">
+      <h1>Order details</h1>
+      <div class="underline"></div>
+      <p>“Where Every Cake Tells a Story”</p>
+    </section>
+
+    <!-- Content -->
+    <section class="order-wrap">
+
+      <!-- Form -->
+      <div class="form-card">
+        <h2>Order form</h2>
+
+        <form class="order-form">
+          <div class="field">
+            <label for="name">NAME</label>
+            <input id="name" type="text" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" required />
+          </div>
+
+          <div class="field">
+            <label for="date">Event Date</label>
+            <input id="date" type="text" required />
+          </div>
+
+          <div class="field">
+            <label for="type">cake type</label>
+            <input id="type" type="text" required />
+          </div>
+
+          <div class="field">
+            <label for="msg">Custom message</label>
+            <textarea id="msg" rows="6"></textarea>
+          </div>
+
+          <button class="submit-btn" type="submit">submit order request</button>
+        </form>
+      </div>
+
+      <!-- Details -->
+      <aside class="details-card">
+        <h2>Order details</h2>
+
+        <ul class="details-list">
+          <li>
+            <span class="bullet"></span>
+            Minimum notice: 48–72 hours
+          </li>
+          <li>
+            <span class="bullet"></span>
+            Custom cakes need confirmation
+          </li>
+          <li>
+            <span class="bullet"></span>
+            Payment handled offline
+          </li>
+          <li>
+            <span class="bullet"></span>
+            We contact you by email/WhatsApp
+          </li>
+        </ul>
+      </aside>
+
+    </section>
+
+    <!-- Footer (same style as your other pages) -->
+    <footer class="footer">
+      <p>© 2026 SweetRoot Bakery. All rights reserved.</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

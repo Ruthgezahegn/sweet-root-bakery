@@ -1,0 +1,191 @@
+/* gallery.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+  --pink:#ff66cc;
+  --pink-dark:#ff1493;
+  --bg:#ffeaf3;
+  --card:#ffffff;
+  --ink:#1c1c1c;
+  --shadow: 0 10px 20px rgba(0,0,0,0.10);
+  --radius: 14px;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family:"Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* HEADER */
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.navbar{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand{
+  font-family:"Playfair Display", serif;
+  font-weight:700;
+  font-size:20px;
+  text-decoration:none;
+  color: var(--ink);
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.nav-links a{
+  text-decoration:none;
+  color:#3a3a3a;
+  font-weight:500;
+  transition:.25s;
+  text-transform: none;
+}
+.nav-links a:hover{ color: var(--pink-dark); }
+.nav-links a.active{ color: var(--pink-dark); }
+
+.page{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px 18px 30px;
+}
+
+/* HERO */
+.gallery-hero{
+  text-align: center;
+  padding: 56px 16px 40px;
+  border-radius: 18px;
+  background-color: #ffeaf3;
+  background-image: url("../images/pattern.jpg");
+  background-repeat: repeat;
+  background-size: 220px;
+  box-shadow: var(--shadow);
+}
+
+.gallery-hero h1{
+  font-family:"Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.underline{
+  width: 210px;
+  height: 6px;
+  background: var(--pink);
+  border-radius: 999px;
+  margin: 0 auto 14px;
+}
+
+.gallery-hero p{
+  font-size: 14px;
+  color:#3f3f3f;
+}
+
+/* SECTION TITLES */
+.gallery-section{
+  padding-top: 18px;
+}
+.gallery-section h2{
+  font-family:"Playfair Display", serif;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 18px 0 12px;
+}
+
+/* PHOTOS */
+.photo-grid{
+  display: grid;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.photo{
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 14px rgba(0,0,0,0.10);
+}
+.photo{
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 8px 14px rgba(0,0,0,0.10);
+}
+
+.photo:hover img{
+  transform: scale(1.08);
+}
+
+
+.photo img{
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Layouts like your screenshot */
+.grid-4{ grid-template-columns: repeat(4, 1fr); }
+.grid-3{ grid-template-columns: repeat(4, 1fr); }
+
+.grid-2-centered{
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.grid-2-tight{
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hover effect (nice but still simple) */
+.photo:hover{
+  transform: translateY(-2px);
+  transition: .2s;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  margin-top: 18px;
+  background: #ffd1e6;
+  border-radius: 12px;
+  padding: 14px 10px;
+  font-size: 12px;
+  color:#2a2a2a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+  .grid-4{ grid-template-columns: repeat(2, 1fr); }
+  .grid-3{ grid-template-columns: repeat(2, 1fr); }
+  .photo img{ height: 170px; }
+}
+
+@media (max-width: 520px){
+  .grid-4, .grid-3{ grid-template-columns: 1fr; }
+  .grid-2-centered, .grid-2-tight{
+    max-width: 100%;
+    grid-template-columns: 1fr;
+  }
+}

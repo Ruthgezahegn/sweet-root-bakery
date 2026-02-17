@@ -1,0 +1,256 @@
+/* about.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+  --pink:#ff66cc;
+  --pink-dark:#ff1493;
+  --bg:#ffeaf3;
+  --panel:#fff4f6;
+  --ink:#1c1c1c;
+  --muted:#4a4a4a;
+  --shadow: 0 10px 20px rgba(0,0,0,0.10);
+  --radius: 14px;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family:"Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* HEADER */
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.navbar{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand{
+  font-family:"Playfair Display", serif;
+  font-weight:700;
+  font-size:20px;
+  text-decoration:none;
+  color: var(--ink);
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.nav-links a{
+  text-decoration:none;
+  color:#3a3a3a;
+  font-weight:500;
+  transition:.25s;
+}
+.nav-links a:hover{ color: var(--pink-dark); }
+.nav-links a.active{ color: var(--pink-dark); }
+
+.page{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px 18px 30px;
+}
+
+/* HERO */
+.about-hero{
+  text-align: center;
+  padding: 56px 16px 42px;
+  border-radius: 18px;
+  background-color: #ffeaf3;
+  background-image: url("../images/pattern.jpg");  
+  background-repeat: repeat;
+  background-size: 220px;
+  box-shadow: var(--shadow);
+}
+.about-hero h1{
+  font-family:"Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+.hero-quote{
+  font-size: 13px;
+  color:#3f3f3f;
+  margin-bottom: 10px;
+}
+.underline{
+  width: 210px;
+  height: 6px;
+  background: var(--pink);
+  border-radius: 999px;
+  margin: 0 auto;
+}
+
+/* TEAM */
+.team{
+  padding-top: 18px;
+}
+
+.team-row{
+  display:grid;
+  grid-template-columns: 360px 1fr;
+  gap: 18px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.team-row.reverse{
+  grid-template-columns: 1fr 360px;
+}
+
+.team-img{
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.team-img img{
+  width:100%;
+  height: 240px;
+  object-fit: cover;
+  display:block;
+}
+
+.team-text{
+  background: var(--panel);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.team-text h2{
+  font-family:"Playfair Display", serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.role{
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.team-text p{
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-bottom: 8px;
+}
+
+/* BTS */
+.bts{
+  margin-top: 18px;
+  text-align: center;
+  padding: 12px 0 4px;
+}
+
+.bts h2{
+  font-family:"Playfair Display", serif;
+  font-size: 16px;
+  color: #a24a6a;
+  margin-bottom: 14px;
+}
+
+.bts-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.bts-card{
+  background:#fff;
+  border-radius: 12px;
+  overflow:hidden;
+  box-shadow: var(--shadow);
+}
+
+.bts-card img{
+  width:100%;
+  height: 210px;
+  object-fit: cover;
+  display:block;
+}
+
+/* CTA STRIP */
+.cta-strip{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  background: #f6c1d6;
+  border-radius: 12px;
+  padding: 14px 14px;
+}
+
+.cta-strip p{
+  font-family:"Playfair Display", serif;
+  font-size: 16px;
+  color:#1f1f1f;
+}
+
+.cta-btn{
+  background:#ffd9dd;
+  color:#222;
+  text-decoration:none;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition:.2s;
+}
+
+.cta-btn:hover{
+  background: var(--pink);
+  color:#fff;
+  transform: translateY(-1px);
+}
+/* When row is reversed, put TEXT first then IMAGE */
+.team-row.reverse .team-img{
+  grid-column: 2;
+}
+.team-row.reverse .team-text{
+  grid-column: 1;
+}
+
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  margin-top: 18px;
+  background: #ffd1e6;
+  border-radius: 12px;
+  padding: 14px 10px;
+  font-size: 12px;
+  color:#2a2a2a;
+}/* RESPONSIVE */
+@media (max-width: 900px){
+  .team-row,
+  .team-row.reverse{
+    grid-template-columns: 1fr;
+  }
+  .team-img img{ height: 280px; }
+  .bts-grid{ grid-template-columns: 1fr; }
+  .bts-card img{ height: 180px; }
+  .cta-strip{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
