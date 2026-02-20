@@ -1,0 +1,132 @@
+ /* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+ :root{
+  --pink: #ff66cc;
+  --pink-dark: #ff1493;
+  --page-bg: #ffeaf3;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --card: #ffffff;
+  --shadow: 0 10px 22px rgba(0,0,0,0.08);
+  --radius: 14px;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family: "Poppins", sans-serif;
+  background: var(--page-bg);
+  color: var(--ink);
+}
+
+ /* HEADER */
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.navbar{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand{
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #3a3a3a;
+  font-weight: 500;
+  transition: .25s;
+  position: relative;
+}
+
+.nav-links a:hover{ color: var(--pink-dark); }
+
+.nav-links a.active{
+  color: var(--pink-dark);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    height: 80vh;
+    background-color: #fde4f2; /* Light pink background */
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+    z-index: 2;
+}
+
+.script-font {
+    font-family: 'Cursive', sans-serif; /* Use a Google Font like 'Great Vibes' here */
+    font-style: italic;
+    color: #5a3e3e;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 1.2rem;
+    color: #333;
+    max-width: 400px;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+/* The Button */
+.cta-button {
+    background-color: #ff22cc;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    width: fit-content;
+    text-transform: uppercase;
+}
+
+/* The Curved Image Section */
+.hero-image {
+    flex: 1;
+    background-color: white;
+    border-top-left-radius: 50% 100%; /* Creates the curve */
+    border-bottom-left-radius: 50% 100%;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
